@@ -5,4 +5,5 @@ Usage: python {path-to}genome_tools.py prep4apollo genome_sequence={path to geno
 Example 1 (recommended use case): Take blast output (in csv format, "-outfmt 10") and exonerate output and make gffs.   
 blast_output.csv = path to csv format blast output   
 exonerate_output.txt = path to exonerate output (default output format fine; results of multiple exonerate runs can be concatenated using "cat" and then the cat output given here)  
+
     python {path-to}genome_tools.py prep4apollo exon_blast_csv=blast_output.csv exonerate_output=exonerate_output.txt
